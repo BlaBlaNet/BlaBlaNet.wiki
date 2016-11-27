@@ -33,7 +33,7 @@ After installing it, you’ll see a message that tells you HHVM is installed.
 * $hhvm whatever.php
 *
 * You can use HHVM for /usr/bin/php even if you have php-cli
-* installed but I NOT REDCOMEND THAT WITH HUBZILLA:
+* installed but I NOT RECOMEND THAT WITH BlablaNet Social Network:
 * $ sudo /usr/bin/update-alternatives \
 * –install /usr/bin/php php /usr/bin/hhvm 60
 ********************************************************************
