@@ -20,12 +20,21 @@ It could take a few moments before the MySQLTuner provides you with the final re
 As a result, you should get something like this:
 
  `**-------- Recommendations -----------------------------------------------------**`
+
  `**General recommendations:**`
+
      `**Run OPTIMIZE TABLE to defragment tables for better performance**`
+
      `**Reduce or eliminate unclosed connections and network issues**`
+
      `**When making adjustments, make tmp_table_size/max_heap_table_size equal**`
+
      `**Reduce your SELECT DISTINCT queries which have no LIMIT clause**`
+
  `**Variables to adjust:**`
+
      `**query_cache_type (=1)**`
+
      `**tmp_table_size (> 16M)**`
+
      `**max_heap_table_size (> 16M)**`
