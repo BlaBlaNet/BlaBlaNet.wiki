@@ -1,4 +1,6 @@
-MySQLTuner is a tool written in Perl which helps you increase the performance of your MySQL database server. It is really easy to use and it is recommended to analyze your BlaBlaNet Social Network regularly in order to get the best performances.  
+**### MySQLTuner is a tool written in Perl **
+
+which helps you increase the performance of your MySQL database server. It is really easy to use and it is recommended to analyze your BlaBlaNet Social Network regularly in order to get the best performances.  
 
 
 First of all, login to your server and perform a system upgrade. It may take a few minutes but it is crucial for your server’s security. Use the following command to upgrade all your system software to the latest version available:
@@ -13,7 +15,8 @@ The first way is to use the apt package manager. It is a little easier and faste
 
 To run MySQLTuner, you can execute the command:
 
-sudo mysqltuner
+**sudo mysqltuner**
+
 It could take a few moments before the MySQLTuner provides you with the final report.
 
 
