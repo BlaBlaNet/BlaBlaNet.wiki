@@ -13,4 +13,7 @@ To reenable, use the following command:
 
 To make this permanent set the following into /etc/sysctl.conf (if you have such a file)
 
-net.ipv4.conf.icmp_echo_ignore_all = 1
+`net.ipv4.icmp_echo_ignore_all = 1`
+Now execute following command to apply settings immediately without rebooting system.
+
+# `sysctl -p`
